@@ -1,3 +1,9 @@
+## Unreleased
+
+- Added local package installation and a `caesar-cipher` command for the existing CLI.
+- Added GitHub Actions tests and maintenance guidance.
+- Corrected README examples and clarified the cipher's educational purpose.
+
 # Release v1.0.0 — Caesar Cipher
 
 **Tag:** `v1.0.0`
