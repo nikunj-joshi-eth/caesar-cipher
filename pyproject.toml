@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "caesar-cipher"
+dynamic = ["version"]
+description = "Educational Caesar cipher library and command-line tool"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{name = "Nikunj Joshi"}]
+
+[project.scripts]
+caesar-cipher = "caesar_cipher.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "caesar_cipher.__version__"}
